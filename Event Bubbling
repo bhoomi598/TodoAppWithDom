@@ -1,0 +1,2 @@
+jb children ka effect parent pr padta h toh isko hee event bubbling kehte hain
+isko rokne ke liye (stop.propogation) ka use krte hain
